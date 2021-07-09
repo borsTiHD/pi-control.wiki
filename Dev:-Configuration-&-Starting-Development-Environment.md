@@ -1,3 +1,6 @@
+Please make sure that you have completed the preparations presented here.
+- xxx
+
 # Setup configuration
 
 Create .env file in root (`./pi-control/.env`)
