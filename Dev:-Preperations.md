@@ -1,4 +1,5 @@
-Hint: You only need this preperation, if you want to contribute on this project, run the developer environment, or deploy your own build.
+You need this preperation only, if you want to contribute to this project and run the developer environment.  
+It is also needed, if you want to deploy and generate your own build from source.
 
 Install NodeJS
 ```
