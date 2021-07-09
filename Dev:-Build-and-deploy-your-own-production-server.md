@@ -21,4 +21,7 @@ You only need to execute the following command.
 $ yarn start
 ```
 
-If you want to run the server under a different port, you can create an `.env` file for it.  
+If you want to run the server under a different port, you can create an `.env` file for it in root (./pi-control/.env).  
+```
+PORT_PRODUCTION=8800 // (optional) - determines the port for production build
+```
