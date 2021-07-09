@@ -1,6 +1,4 @@
-# Developing
-
-## Preperations (one time)
+# Preperations (one time)
 
 Install NodeJS
 ```
@@ -32,7 +30,7 @@ Installing dependencies
 $ yarn install
 ```
 
-## Starting Development Environment
+# Starting Development Environment
 
 Setup optional config.  
 Create .env file in root (`./pi-control/.env`)
