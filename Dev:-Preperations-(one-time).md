@@ -1,3 +1,5 @@
+Hint: You only need this preperation, if you want to contribute on this project, run the developer environment, or deploy your own build.
+
 Install NodeJS
 ```
 # install nodejs
