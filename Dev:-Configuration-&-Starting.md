@@ -9,6 +9,7 @@ DEV_HOST_IP=192.168.2.78 // (optional) - only needed if you want to access over 
 DEV_PORT_FRONTEND=3000 // (optional) - determines the port for the webpage
 DEV_PORT_BACKEND=3001 // (optional) - determines the port for the api server
 PORT_PRODUCTION=8800 // (optional) - determines the port for production build
+DEV_USER=true // (optional) - if set to 'true' you can log in with random login data
 ```
 
 # Start development environment
