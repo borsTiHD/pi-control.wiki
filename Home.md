@@ -1,5 +1,13 @@
 # Introduction
-Welcome to the pi-control wiki!  
+Welcome to the pi-control wiki!
+
+# Installation
+_Work in progress..._  
+Download the latest version from releases: https://github.com/borsTiHD/pi-control/releases  
+Extract the archive, change to the subdirectory and start the app with the following command:  
+```bash
+$ sudo yarn start
+```
 
 # Contribution
 If you want to contribute to this project, please take a look at the following instructions:  
