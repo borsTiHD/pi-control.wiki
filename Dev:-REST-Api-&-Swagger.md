@@ -1,6 +1,8 @@
 Please make sure that you have completed the preparations presented here.
 - [Dev: Preperations](https://github.com/borsTiHD/pi-control/wiki/Dev:-Preperations)
 
+***
+
 # Introduction
 The Express Server used provides a REST api.  
 All API endpoints are documented via Swagger and can be tested there.
