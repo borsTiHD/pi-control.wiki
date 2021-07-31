@@ -1,6 +1,8 @@
 Please make sure that you have completed the preparations presented here.
 - [Dev: Preperations](https://github.com/borsTiHD/pi-control/wiki/Dev:-Preperations)
 
+***
+
 # Setup configuration
 
 Create .env file in root (`./pi-control/.env`)
