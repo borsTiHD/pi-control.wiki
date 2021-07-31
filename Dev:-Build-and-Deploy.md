@@ -1,6 +1,8 @@
 Please make sure that you have completed the preparations presented here.
 - [Dev: Preperations](https://github.com/borsTiHD/pi-control/wiki/Dev:-Preperations)
 
+***
+
 # Build
 
 Run the following command.  
