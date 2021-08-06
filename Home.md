@@ -1,6 +1,11 @@
 # Introduction
 Welcome to the pi-control wiki!
 
+## Requirements
+- **NodeJS**: `16.x`
+- **Yarn**: `1.22.x`
+- **Npm**: _not testet (optional)_
+
 ## Install & running the app
 Download the latest version from releases: [Release / Download](https://github.com/borsTiHD/pi-control/releases)  
 Extract the archive, change to the subdirectory, install dependencies and start the app:  
