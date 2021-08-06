@@ -1,12 +1,13 @@
 # Introduction
 Welcome to the pi-control wiki!
 
-# Installation
-_Work in progress..._  
-Download the latest version from releases: https://github.com/borsTiHD/pi-control/releases  
-Extract the archive, change to the subdirectory and start the app with the following command:  
+## Install & running the app
+Download the latest version from releases: [Release / Download](https://github.com/borsTiHD/pi-control/releases)  
+Extract the archive, change to the subdirectory, install dependencies and start the app:  
 ```bash
-$ sudo yarn start
+$ cd pi-control
+$ yarn install # npm install
+$ sudo yarn start # sudo npm start
 ```
 
 # Contribution
