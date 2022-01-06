@@ -5,7 +5,9 @@ Please make sure that you have completed the preparations presented here.
 
 # Setup configuration
 
-Create .env file in root (`./pi-control/.env`)
+Create .env file in root (`./pi-control/.env`).
+Works only after the first registration process has been completed.
+
 ```
 DEV_HOST_IP=192.168.2.78 // (optional) - only needed if you want to access over remote (eg. access your raspberry pi)
 DEV_PORT_FRONTEND=3000 // (optional) - determines the port for the webpage
