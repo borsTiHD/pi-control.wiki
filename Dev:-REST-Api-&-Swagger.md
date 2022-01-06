@@ -8,13 +8,13 @@ The Express Server used provides a REST api.
 All API endpoints are documented via Swagger and can be tested there.
 
 # Swagger
-If you are in the development environment, you can access Swagger directly in the `Develpoment` module by clicking the `GO TO SWAGGER DOCS` button.  
+If you are in the development environment, you can access Swagger Docs directly over the sidebar by clicking the `Swagger Docs` link.  
 Alternatively, you can access Swagger manually via the following URL: `http://{host}:{port}/api-docs/`
-- Host: `localhost` or adress to your server
-- Port: `3001` (default)
+- Host: `localhost` or remote adress/ip
+- Port: `3001` (default: 3001, or `DEV_PORT_BACKEND` value set in `.env`)
 
 # REST Api
 The REST Api itself can be accessed via the following URL: `http://{host}:{port}/{basePath}`
 - Host: `localhost` or adress to your server
-- Port: `3001` (default on dev) / `8800` (default on production)
+- Port: `3001` (default: 3001 on dev) / `8800` (default: 8800 on production)
 - basePath: `api/v1`
